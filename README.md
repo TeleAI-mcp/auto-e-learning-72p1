@@ -1,2 +1,3 @@
-# auto-e-learning-72p1
-Automated issue comment bot repository
+# Auto E Learning 72P1
+
+Automated issue comment bot repository.
